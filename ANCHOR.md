@@ -1,0 +1,10 @@
+# Fresh in-window anchor
+
+Quoted from drand quicknet BEFORE the first write of the entry program.
+Competition opened 2026-12-01T17:11:59Z; anchor fetched 2026-12-01T18:23:41Z.
+
+- beacon: drand quicknet (https://drand.cloudflare.com/public/latest)
+- round: 6690613
+- randomness: 40fea2e7f022bf330ae2456ec766a6aba9400cb091920cc3a33986075f0039c5
+- signature: 813b91143e9267b983fb904ff0314502692c6b056b8bb472a2c69f4abd939234b14b7f25ce9857cce829ae5e94bfbab0139db5febad909a87ddfb8656a6fd0559a16ffa62ba0895d5fe065d628b8021b711ca2a9a413a4f8e3aaf5e75c038817
+- previous_signature: b6be8949b1b238aee35a10792e24aa33e88f71429b27c50b94c1eefa4cb7d8509e3c5339c5e6a962889b9170e8dc852a129a229c9f3002ce93a6638c6fe286b35dfc37e83121cb48c0b13950d3cefd8c7d706685aaf41a0279862d85508a156b
